@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Tunnel numbers of non-alternating knots: the open 11/12-crossing cases and the 13-crossing census"
+authors:
+  - family-names: Bryant
+    given-names: "Birch"
+    affiliation: "University of North Alabama"
+    orcid: "https://orcid.org/0009-0006-0050-2635"
+version: "1.0"
+date-released: "2026-12-1"
+license: CC-BY-4.0
+doi: ""
+repository-code: "github.com/birbryant/nonalternating_tunnelno"
